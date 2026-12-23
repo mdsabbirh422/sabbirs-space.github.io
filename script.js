@@ -4,7 +4,7 @@ const tabPanels = document.querySelectorAll('.tab-panel');
 const tabLinks = document.querySelectorAll('[data-tab-link]');
 const themeToggle = document.getElementById('themeToggle');
 
-const VALID_TABS = new Set(['home', 'research', 'projects', 'writing', 'about']);
+const VALID_TABS = new Set(['home', 'research', 'projects', 'notes', 'writing', 'about']);
 
 function switchTab(tabId, updateHash = true) {
   const target = VALID_TABS.has(tabId) ? tabId : 'home';
